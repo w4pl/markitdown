@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<smses count="3" backup_set="test" backup_date="1748995200000" type="full">
+  <sms date="1748995200000" type="1" contact_name="Alice Smith" body="Hey, how are you?" address="+15550001234" />
+  <sms date="1748995260000" type="2" contact_name="Alice Smith" body="Doing great, thanks!" address="+15550001234" />
+  <mms date="1748995320000" msg_box="1" contact_name="Alice Smith" address="+15550001234" m_type="132">
+    <parts>
+      <part seq="0" ct="text/plain" text="Check out this image!" />
+      <part seq="1" ct="image/png" data="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==" />
+    </parts>
+    <addrs>
+      <addr address="+15550001234" type="137" charset="106" />
+    </addrs>
+  </mms>
+</smses>
